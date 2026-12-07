@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Chillow Overlay</string>
+    <string name="acc_desc">Служба тапов для оверлея: спрей и тапы в заданной точке экрана.</string>
+</resources>
